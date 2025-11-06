@@ -2,7 +2,7 @@ import java.time.LocalTime;
 import java.time.format.DateTimeFormatter;
 import java.util.Scanner;
 
-public class PE4 {
+public class PE5 {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 
@@ -512,4 +512,5 @@ public class PE4 {
             }
         }
     }
+
 }
